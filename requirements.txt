@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+vaderSentiment
+textblob
+google-genai

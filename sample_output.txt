@@ -1,0 +1,18 @@
+SAMPLE RUN OUTPUT
+Product Review Sentiment Dashboard
+Loaded and analyzed 12 reviews using VADER.
+
+Total reviews: 12
+Positive: 4
+Neutral: 1
+Negative: 7
+Average rating: 3.00 / 5
+
+Most negative reviews (example):
+1. Very bad sound quality and the battery is awful.
+2. Terrible battery and poor build quality. It stopped working.
+3. Battery drains quickly and the phone gets hot. Very disappointed.
+4. The screen cracked easily and customer support was unhelpful.
+5. The charging port broke and service was slow.
+
+Note: This is an illustrative sample output. Exact sentiment scores and counts are calculated by the selected analyzer when the Streamlit app runs.
